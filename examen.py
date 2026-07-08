@@ -99,7 +99,7 @@ def stock_plataforma(plataforma):
 
     total = 0
     
-    for id , datos in juegos.items():
+    for id , datos in inventario.items():
 
         if datos[1].lower() == plataforma.lower():
 
